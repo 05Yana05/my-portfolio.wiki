@@ -7,4 +7,4 @@
 ## Структура
 - index.html – главная страница
 
-[Развёртывание](Deployment) | [Архитектура](Architecture)
+[Архитектура](Architecture) | [Развёртывание](Deployment)
